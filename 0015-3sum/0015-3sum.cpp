@@ -1,7 +1,9 @@
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
+
         vector<vector<int>> ans;
+
         int n = nums.size();
 
         sort(nums.begin(), nums.end());
@@ -22,8 +24,7 @@ public:
                     k--;
 
                 else {
-                    vector<int> temp = {nums[i], nums[j], nums[k]};
-                    ans.push_back(temp);
+                    ans.push_back({nums[i], nums[j], nums[k]});
                     j++;
                     k--;
                     while (j < k && nums[j] == nums[j-1])
