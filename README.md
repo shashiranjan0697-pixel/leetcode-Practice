@@ -425,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/shashiranjan0697-pixel/leetcode-Practice/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/shashiranjan0697-pixel/leetcode-Practice/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/shashiranjan0697-pixel/leetcode-Practice/tree/master/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/shashiranjan0697-pixel/leetcode-Practice/tree/master/0058-length-of-last-word) |
 | [0115-distinct-subsequences](https://github.com/shashiranjan0697-pixel/leetcode-Practice/tree/master/0115-distinct-subsequences) |
 | [0205-isomorphic-strings](https://github.com/shashiranjan0697-pixel/leetcode-Practice/tree/master/0205-isomorphic-strings) |
 | [0299-bulls-and-cows](https://github.com/shashiranjan0697-pixel/leetcode-Practice/tree/master/0299-bulls-and-cows) |
