@@ -1,7 +1,7 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        set<int> st;
+        unordered_set<int> st;
         vector<int> ans;
 
         for(auto &ele : bulbs) {
@@ -15,7 +15,8 @@ public:
         for(auto &ele : st)
             ans.push_back(ele);
 
-        
+        sort(ans.begin(), ans.end());
+
     return ans;
     }
 };
